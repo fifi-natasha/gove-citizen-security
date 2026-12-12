@@ -1,0 +1,14 @@
+# Java / Maven
+target/
+*.class
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# SSL keystore and secrets
+*.p12
+*.jks
+.env
